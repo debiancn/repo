@@ -58,11 +58,6 @@ Debian 中文社区提供了一系列软件，可作为对 Debian 官方仓库�
   sudo rm -fv /etc/apt/sources.list.d/debiancn.list;
   sudo apt update;
 
-Debian 中文社区软件源列表说明
------------------------------------
-
-这里列出社区软件源维护列表。使用 Git 管理的软件包打包脚本以子模块的形式给出。
-
 软件包一览
 ------------------
 
